@@ -1,0 +1,10 @@
+export default function Contact() {
+  return (
+    <section>
+      <h2>Contact</h2>
+      <p>Email: vijay@email.com</p>
+      <p>LinkedIn: linkedin.com/in/vijaysagar</p>
+      <p>GitHub: github.com/vijaysagar</p>
+    </section>
+  );
+}

@@ -1,0 +1,17 @@
+export default function Projects() {
+  return (
+    <section>
+      <h2>Key Projects</h2>
+
+      <div className="project-card">
+        <h3>NDMC 24x7 Smart Water</h3>
+        <p>DMA, AMI, SCADA, Billing Integration</p>
+      </div>
+
+      <div className="project-card">
+        <h3>Chandrawal WTP Automation</h3>
+        <p>SCADA, VFD Pump Control, Instrumentation</p>
+      </div>
+    </section>
+  );
+}

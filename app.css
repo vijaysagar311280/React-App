@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f8fc;
+  color: #222;
+}
+
+section {
+  padding: 40px 15%;
+}
+
+h2 {
+  color: #0a4d8c;
+}
+
+.project-card {
+  background: white;
+  padding: 15px;
+  margin-top: 10px;
+  border-left: 4px solid #0a4d8c;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}

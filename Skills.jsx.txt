@@ -1,0 +1,14 @@
+export default function Skills() {
+  return (
+    <section>
+      <h2>Core Skills</h2>
+      <ul>
+        <li>SCADA & PLC</li>
+        <li>Smart Water & NRW</li>
+        <li>AMI / AMR Metering</li>
+        <li>OT Cybersecurity</li>
+        <li>DevOps & IT-OT Integration</li>
+      </ul>
+    </section>
+  );
+}

@@ -1,0 +1,7 @@
+export default function Navbar() {
+  return (
+    <nav style={{ padding: "15px 15%", background: "#0a4d8c", color: "white" }}>
+      <h2>Vijay Sagar</h2>
+    </nav>
+  );
+}
